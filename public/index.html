@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffcf3">
+  <title>Лавка · Симулятор торговли</title>
+  <link rel="icon" href="shop.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="scene.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a href="#shop" class="brand"><img width="43" height="40" alt="" src="shop.svg">Лавка</a>
+      <nav aria-label="Разделы">
+        <a href="#shop" data-icon="bag">Магазин</a>
+        <a href="#ledger" data-icon="book">Журнал</a>
+        <a href="#demand" data-icon="bars">Спрос</a>
+      </nav>
+      <div class="tools">
+        <span id="status" role="status">Загрузка…</span>
+        <button class="plain" data-act="settings" data-icon="gear" aria-label="Правила и настройки"></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main"><p>Открываем лавку…</p></main>
+  <dialog aria-labelledby="dialog-title"><div id="panel"></div></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>Для игры включите JavaScript.</noscript>
+</body>
+</html>
